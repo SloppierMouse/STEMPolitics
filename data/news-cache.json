@@ -1,5 +1,31 @@
 [
   {
+    "id": "02cced90187fac0970acfe20abdc2761bd6af69f",
+    "title": "Protected areas must take future ecosystem change into account",
+    "url": "https://www.nature.com/articles/d41586-026-03909-z",
+    "source": "Nature News",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "topic": "Climate",
+    "summary": "Conservation strategies for protected areas need to account for how ecosystems will change due to climate and other environmental factors in the future. The article emphasizes that static protection approaches may be inadequate without considering dynamic ecosystem shifts.",
+    "summaryIsFallback": false,
+    "coverageScore": 1,
+    "featured": false,
+    "addedAt": "2026-12-02T07:44:16.864Z"
+  },
+  {
+    "id": "948938d635787539956ed6e28af89e3a3ae5d244",
+    "title": "Regulators must keep testing AI systems even after initial release",
+    "url": "https://www.nature.com/articles/d41586-026-03910-6",
+    "source": "Nature News",
+    "publishedAt": "2026-12-01T00:00:00.000Z",
+    "topic": "AI Policy",
+    "summary": "Regulators should continue testing and evaluating AI systems after they are deployed rather than limiting oversight to pre-release phases. Ongoing monitoring and assessment of released AI systems could help identify emerging risks and ensure continued compliance with safety standards.",
+    "summaryIsFallback": false,
+    "coverageScore": 1,
+    "featured": false,
+    "addedAt": "2026-12-02T07:44:18.169Z"
+  },
+  {
     "id": "2c68d7c3568c148a950e78f810ad0b119c439973",
     "title": "Why the incoming US Congress should ban the development of self-improving AI",
     "url": "https://www.nature.com/articles/d41586-026-03849-8",
