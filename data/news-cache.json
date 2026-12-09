@@ -1,5 +1,18 @@
 [
   {
+    "id": "ff08f81824baf29c9abf09018a21f91a995ba87e",
+    "title": "Trump cut funding for an Arctic climate report. Scientists produced it anyway",
+    "url": "https://www.npr.org/2026/12/08/nx-s1-6065986/trump-stopped-funding-climate-report-scientists-arctic",
+    "source": "NPR Science",
+    "publishedAt": "2026-12-08T19:00:00.000Z",
+    "topic": "Climate",
+    "summary": "The 2024 Arctic Report Card documents continued rapid warming in the Arctic region relative to global temperatures, despite losing federal funding. The scientific community mobilized to complete the report independently after the Trump administration cut its funding.",
+    "summaryIsFallback": false,
+    "coverageScore": 1,
+    "featured": false,
+    "addedAt": "2026-12-09T02:23:32.345Z"
+  },
+  {
     "id": "73159371d203bc2f2cc6e0aa12b0a48621be67e5",
     "title": "First images from NASA's Roman Space Telescope capture the universe like never before",
     "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
