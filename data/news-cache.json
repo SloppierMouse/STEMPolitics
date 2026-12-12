@@ -1,5 +1,18 @@
 [
   {
+    "id": "d8c4bdbec4b07af12ac37420bc02d967e8e66dfb",
+    "title": "Tracking microplastics in wild ecosystems",
+    "url": "https://www.nature.com/articles/d41586-026-03691-y",
+    "source": "Nature News",
+    "publishedAt": "2026-12-11T00:00:00.000Z",
+    "topic": "Science Funding",
+    "summary": "Researchers are developing methods to track and measure microplastic pollution in natural environments. This work aims to better understand the distribution and impact of microplastics across wild ecosystems.",
+    "summaryIsFallback": false,
+    "coverageScore": 1,
+    "featured": false,
+    "addedAt": "2026-12-12T23:53:09.181Z"
+  },
+  {
     "id": "391ddbd11b8897fe48ada15413057459d03e0695",
     "title": "Evidence for climate change’s impact on health continues to mount",
     "url": "https://www.sciencenews.org/article/climate-change-health-endangerment",
@@ -11,6 +24,19 @@
     "coverageScore": 1,
     "featured": false,
     "addedAt": "2026-12-10T23:53:50.478Z"
+  },
+  {
+    "id": "e61bfe74c011d4bd099dcb87fdc039ae6130b953",
+    "title": "AI researchers’ big fear: being responsible for a technology they do not control",
+    "url": "https://www.nature.com/articles/d41586-026-04063-2",
+    "source": "Nature News",
+    "publishedAt": "2026-12-10T00:00:00.000Z",
+    "topic": "AI Policy",
+    "summary": "AI researchers express concern about accountability for artificial intelligence systems whose behavior they cannot fully predict or control. The article explores tensions between researchers' responsibility for AI development and the technical limitations in governing these systems' outcomes.",
+    "summaryIsFallback": false,
+    "coverageScore": 1,
+    "featured": false,
+    "addedAt": "2026-12-12T23:53:10.414Z"
   },
   {
     "id": "9b3149eecd742c805dab689f53858df3713a8da6",
@@ -570,44 +596,5 @@
     "coverageScore": 1,
     "featured": false,
     "addedAt": "2026-10-30T22:52:35.671Z"
-  },
-  {
-    "id": "15eede545509d0da8e0c0529bacec7d0e7433616",
-    "title": "Genetic variants that alter gene regulation in specific cell types are closely tied to disease",
-    "url": "https://www.nature.com/articles/d41586-026-03067-2",
-    "source": "Nature News",
-    "publishedAt": "2026-10-28T00:00:00.000Z",
-    "topic": "Health",
-    "summary": "Researchers have identified genetic variants that affect gene regulation in specific cell types and found strong associations between these variants and disease susceptibility. This discovery advances understanding of how genetic variation contributes to disease mechanisms at the cellular level.",
-    "summaryIsFallback": false,
-    "coverageScore": 1,
-    "featured": false,
-    "addedAt": "2026-10-28T23:02:16.477Z"
-  },
-  {
-    "id": "0ea79c5107cf6717c16cb3858168d8c0307e2bd8",
-    "title": "Revered NASA spacecraft is about to perish in flames — astronomers are mourning",
-    "url": "https://www.nature.com/articles/d41586-026-03461-w",
-    "source": "Nature News",
-    "publishedAt": "2026-10-27T00:00:00.000Z",
-    "topic": "Space",
-    "summary": "A NASA spacecraft is approaching the end of its operational life and will be destroyed upon re-entry into Earth's atmosphere. The impending loss of the vessel has prompted notable responses from the astronomical community.",
-    "summaryIsFallback": false,
-    "coverageScore": 1,
-    "featured": false,
-    "addedAt": "2026-10-28T04:58:11.246Z"
-  },
-  {
-    "id": "91187496b156f291b5e0956189c0365cb7c33340",
-    "title": "Global climate body fights for survival: why the IPCC must be saved",
-    "url": "https://www.nature.com/articles/d41586-026-03403-6",
-    "source": "Nature News",
-    "publishedAt": "2026-10-27T00:00:00.000Z",
-    "topic": "Climate",
-    "summary": "The Intergovernmental Panel on Climate Change (IPCC) faces existential challenges that threaten its continued operation. The article argues for the preservation of this key scientific body that assesses climate research and informs international climate policy.",
-    "summaryIsFallback": false,
-    "coverageScore": 1,
-    "featured": false,
-    "addedAt": "2026-10-28T04:58:12.435Z"
   }
 ]
