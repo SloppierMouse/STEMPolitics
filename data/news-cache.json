@@ -1,5 +1,31 @@
 [
   {
+    "id": "8e4bb641ac5bbc96b2d049dce4be53002d242dc5",
+    "title": "An alien ocean’s glint could lead us to a habitable world",
+    "url": "https://www.sciencenews.org/article/alien-ocean-glint-exoplanet-habitable",
+    "source": "Science News",
+    "publishedAt": "2026-12-16T16:00:00.000Z",
+    "topic": "Space",
+    "summary": "NASA's OSIRIS-APEX spacecraft, originally designed to explore asteroids, is being used to observe Earth as if it were an alien planet to test detection methods for potentially habitable worlds. This experimental approach aims to develop techniques for identifying biosignatures and environmental indicators that could help scientists locate habitable exoplanets in future missions.",
+    "summaryIsFallback": false,
+    "coverageScore": 1,
+    "featured": false,
+    "addedAt": "2026-12-16T18:47:24.427Z"
+  },
+  {
+    "id": "15a54253f2ef44c323984b4580f4084013689366",
+    "title": "Why science needs a new deal with technology companies",
+    "url": "https://www.nature.com/articles/d41586-026-04047-2",
+    "source": "Nature News",
+    "publishedAt": "2026-12-16T00:00:00.000Z",
+    "topic": "Tech Regulation",
+    "summary": "The article argues for a revised relationship between the scientific community and technology companies to better serve research and innovation. It addresses governance and policy frameworks that could shape how tech companies support or engage with scientific endeavors.",
+    "summaryIsFallback": false,
+    "coverageScore": 1,
+    "featured": false,
+    "addedAt": "2026-12-16T18:47:22.090Z"
+  },
+  {
     "id": "f9f9a73d50216d9d49efc115015ea18e9a0da42a",
     "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
     "url": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
