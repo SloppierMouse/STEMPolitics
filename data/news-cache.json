@@ -570,18 +570,5 @@
     "coverageScore": 1,
     "featured": false,
     "addedAt": "2026-11-12T10:49:05.318Z"
-  },
-  {
-    "id": "834947044af068d01daeaa743bc3bd23b7855281",
-    "title": "Clearing the way for a transformative stem-cell treatment for Parkinson’s disease",
-    "url": "https://www.nature.com/articles/d41586-026-03167-z",
-    "source": "Nature News",
-    "publishedAt": "2026-11-04T00:00:00.000Z",
-    "topic": "Health",
-    "summary": "Regulatory pathways are being established to advance stem-cell based treatments for Parkinson's disease toward clinical approval. This represents a significant development in translating regenerative medicine research into therapeutic options for neurodegenerative disease patients.",
-    "summaryIsFallback": false,
-    "coverageScore": 1,
-    "featured": false,
-    "addedAt": "2026-11-04T21:10:12.689Z"
   }
 ]
