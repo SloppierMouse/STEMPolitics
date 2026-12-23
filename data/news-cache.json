@@ -1,5 +1,18 @@
 [
   {
+    "id": "d71027a048284363b9a35909c28af0b23138a42d",
+    "title": "Climate change is causing more clouds to form at night — amplifying global warming",
+    "url": "https://www.nature.com/articles/d41586-026-04180-y",
+    "source": "Nature News",
+    "publishedAt": "2026-12-23T00:00:00.000Z",
+    "topic": "Climate",
+    "summary": "Research indicates that climate change is increasing nighttime cloud formation, which amplifies warming by trapping heat in the atmosphere. This feedback mechanism represents an additional climate impact beyond direct greenhouse gas effects that policymakers should consider in climate modeling and mitigation planning.",
+    "summaryIsFallback": false,
+    "coverageScore": 1,
+    "featured": false,
+    "addedAt": "2026-12-23T22:43:22.667Z"
+  },
+  {
     "id": "0eae958882cebfc980af2540d86ec9cda9cf51b3",
     "title": "Following health tips can take up to 22 hours daily. Who has that?",
     "url": "https://www.sciencenews.org/article/follow-health-tips-take-22-hours-daily",
