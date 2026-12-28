@@ -414,18 +414,5 @@
     "coverageScore": 1,
     "featured": false,
     "addedAt": "2026-11-14T16:31:55.635Z"
-  },
-  {
-    "id": "7acf8eacd0f5317c1ab20c4c61d78f31231c6605",
-    "title": "SpaceX's giant rocket may leave NASA in the dust",
-    "url": "https://www.npr.org/2026/11/13/nx-s1-6039312/spacex-nasa-starship-iss-dragon-falcon-musk",
-    "source": "NPR Science",
-    "publishedAt": "2026-11-13T10:00:00.000Z",
-    "topic": "Space",
-    "summary": "SpaceX is developing a large rocket that could outpace NASA's capabilities as the company prepares to retire NASA's primary vehicle for International Space Station access. The development represents a significant shift in how the U.S. may approach crewed space missions and station resupply operations.",
-    "summaryIsFallback": false,
-    "coverageScore": 1,
-    "featured": false,
-    "addedAt": "2026-11-13T16:01:09.974Z"
   }
 ]
