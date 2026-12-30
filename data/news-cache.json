@@ -1,5 +1,18 @@
 [
   {
+    "id": "20317cf90dfcc867c04bae8106ba057fc8af9c3c",
+    "title": "Spacewalk to replace faulty pump on ISS successful",
+    "url": "https://www.npr.org/2026/12/29/nx-s1-6095121/spacewalk-to-replace-faulty-pump-on-iss-successful",
+    "source": "NPR Science",
+    "publishedAt": "2026-12-29T20:40:14.000Z",
+    "topic": "Space",
+    "summary": "Astronauts Joshua Kutryk and Anil Menon successfully completed a spacewalk to repair a faulty cooling system pump on the International Space Station. This was the third spacewalk conducted by the pair in the past week to address the equipment failure.",
+    "summaryIsFallback": false,
+    "coverageScore": 1,
+    "featured": false,
+    "addedAt": "2026-12-30T00:17:14.250Z"
+  },
+  {
     "id": "d71027a048284363b9a35909c28af0b23138a42d",
     "title": "Climate change is causing more clouds to form at night — amplifying global warming",
     "url": "https://www.nature.com/articles/d41586-026-04180-y",
